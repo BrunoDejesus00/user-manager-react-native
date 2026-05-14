@@ -25,8 +25,6 @@ Projeto criado para praticar desenvolvimento mobile e gerenciamento de estado.
 ### Tela Inicial
 ![Home](./assets/screenshots/home.png)
 
-![Home](./assets/screenshots/home2.png)
-
 ### Busca
 ![Search](./assets/screenshots/search.png)
 
